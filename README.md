@@ -44,3 +44,4 @@ Si estás cansado de los cursos teóricos que no resuelven problemas del mundo r
 * 🏫 **Udemy Profile:** [Aprende con mis cursos reales](https://www.udemy.com/user/ramiro-g-gonzalez/)
 * 🌐 **Marca Personal:** **SyntaxSanctuary**
 * 🐙 **GitHub:** [@radaptow](https://github.com/radaptow)
+* 📦 **Ollama:** [@radaptow/aryi](https://ollama.com/radaptow/aryi)
