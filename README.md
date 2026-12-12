@@ -1,4 +1,4 @@
-# ⛩️ Ramiro Garcia Gonzalez (radaptow)
+# ⛩️ Ramiro (radaptow)
 **Programador Independiente & Emprendedor Digital | Fundador de SyntaxSanctuary**
 
 ---
